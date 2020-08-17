@@ -10,3 +10,6 @@ Please explain!
 
 ## Links to other articles / links about IBDD & relevant political philosophy
 Insert links!
+
+### The role of a flux MP
+https://docs.google.com/document/d/1-W78QmfhRWmMgnUoP3i__n8GGrNxKHZxSDvQQxa2zp0/edit?usp=sharing
